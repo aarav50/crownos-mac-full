@@ -1,0 +1,6 @@
+[submodule "crownos-mac"]
+	path = crownos-mac
+	url = https://github.com/aarav50/crownos-mac.git
+[submodule "crownos-mac-installer"]
+	path = crownos-mac-installer
+	url = https://github.com/aarav50/crownos-mac-installer.git
